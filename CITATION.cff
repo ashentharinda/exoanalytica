@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use ExoAnalytica in your research, please cite this software."
+title: "ExoAnalytica"
+type: software
+
+authors:
+  - name: "Thalagaha Waththege Ashen Shavindu Tharinda"
+
+repository-code: "https://github.com/ashentharinda/exoanalytica"
+
+abstract: >-
+  ExoAnalytica is an independent research software project focused on
+  AI-assisted exoplanet discovery, vetting, and characterization.
+  Its research scope includes transit photometry, radial velocity,
+  and gravitational microlensing methods. The project emphasizes
+  scientific transparency, data provenance, reproducibility,
+  and responsible use of astronomical observations.
+
+keywords:
+  - exoplanets
+  - astronomy
+  - artificial intelligence
+  - machine learning
+  - transit photometry
+  - radial velocity
+  - gravitational microlensing
+  - open science
+  - reproducible research
