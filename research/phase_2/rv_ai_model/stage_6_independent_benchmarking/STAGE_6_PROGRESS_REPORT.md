@@ -840,6 +840,61 @@ HD115617 provides a useful provenance-validation case study for Stage 6. The res
 
 This case study does not establish a new planet, independently confirm an existing planet, or qualify the target as an independent AI benchmark.
 
+## 8.9 Common HARPS RV Offset - CCF and Catalogue Discrepancy
+
+**Status:** Eight observations flagged for review. Strong evidence of a common discrepancy between the drift-corrected catalogue RV values and the underlying CCF/BIS measurements. Exact root cause remains unconfirmed.
+
+### Observations investigated
+
+Eight HARPS HAM observations from 2011-06-14/15 were examined using ESO archive provenance records and the corresponding ancillary CCF and BIS products.
+
+| Target | Observation time (UTC) | Catalogue RV (km/s) | CCF-table median (km/s) |
+|---|---|---:|---:|
+| HD192310 | 2011-06-15 06:55:13 | 2093.263635 | -54.222850 |
+| HD192310 | 2011-06-15 06:59:05 | 2093.263124 | -54.222900 |
+| HD192310 | 2011-06-15 07:02:56 | 2093.262374 | -54.221750 |
+| HD192310 | 2011-06-15 10:35:56 | 2093.259377 | -54.223900 |
+| HD192310 | 2011-06-15 10:39:47 | 2093.259717 | -54.224900 |
+| HD215152 | 2011-06-15 10:03:16 | 2133.798009 | -13.688800 |
+| HD96700 | 2011-06-14 23:15:20 | 2160.338278 | +12.841500 |
+| HD96700 | 2011-06-14 23:23:21 | 2160.337962 | +12.841050 |
+
+### CCF and BIS evidence
+
+The archived ancillary TAR products were inspected for all eight observations.
+
+- The CCF `.tbl` products contain per-order RV measurements. Their robust medians are close to the expected stellar velocities.
+- The CCF profiles are centered near the corresponding normal stellar RV ranges, rather than the extreme catalogue values.
+- The BIS FITS profiles contain velocity values close to the same expected stellar RV ranges.
+- The `drs_ccf_rv` values in the provenance cross-match are also near the expected stellar velocities.
+- The catalogue-to-CCF-table median differences range from approximately +2147.483 to +2147.497 km/s.
+
+The close agreement between the CCF-table medians, BIS measurements and `drs_ccf_rv` values, alongside the extreme drift-corrected catalogue RV values, provides strong evidence of a common RV-field discrepancy.
+
+### Interpretation and limitations
+
+The observations show a highly consistent additive discrepancy across three targets and two observing programmes. This pattern is not consistent with ordinary stellar radial-velocity variability.
+
+However, the available evidence does not yet identify the exact processing stage or mechanism responsible. In particular, it does not establish whether the discrepancy originates in a calibration, drift-correction, catalogue-field generation, or subsequent data-handling step.
+
+The finding is therefore classified as an unresolved catalogue/CCF discrepancy, not a confirmed calibration failure. The original catalogue measurements must remain unchanged until the cause is independently established.
+
+### Benchmarking and data-handling consequence
+
+All eight observations have been recorded in:
+
+`data/ccf_catalogue_discrepancy_flags.csv`
+
+Each record has:
+
+- `flag_status = FLAGGED_FOR_REVIEW`
+- `scientific_status = UNCONFIRMED_CATALOGUE_DISCREPANCY`
+- `training_use = EXCLUDE_PENDING_REVIEW`
+
+These records must be excluded from model training and benchmark scoring pending review. This is a provisional data-quality safeguard, not a permanent scientific rejection of the observations or targets.
+
+No original RV values were modified, and no observations were deleted.
+
 ## 9. Current Scientific Assessment
 
 ### Completed
@@ -849,7 +904,7 @@ This case study does not establish a new planet, independently confirm an existi
 - One-to-one observation matching and archive identifier verification.
 - Instrument-mode distribution and BJD/RV numerical consistency checks.
 - NASA Exoplanet Archive publication metadata retrieval and initial planet-mass consistency review.
-- Target-level publication-overlap and cross-pipeline investigations documented in Sections 8.1–8.8:
+- Target-level publication-overlap and cross-pipeline investigations documented in Sections 8.1-8.9:
   - HD10180
   - HD192310
   - HD20794
@@ -858,6 +913,7 @@ This case study does not establish a new planet, independently confirm an existi
   - HD19994
   - HD136352
   - HD72673: ESO archive, CCF mask, DRS-version and activity-indicator investigation documented; negative-control eligibility remains on HOLD.
+- Eight 2011 HARPS observations across HD192310, HD215152 and HD96700 flagged following a common catalogue/CCF RV discrepancy investigation (Section 8.9); excluded from training pending review.
 - Identification of cases where published observations overlap the local archive data and therefore cannot be treated as independent observation-level benchmarks.
 - Documentation of unresolved data-provenance, pipeline, and residual-variability limitations.
 
@@ -870,7 +926,7 @@ This case study does not establish a new planet, independently confirm an existi
 - Establish which targets and observations qualify as genuinely independent benchmarks.
 - Finalize benchmark eligibility and dataset readiness criteria.
 
-Stage 6 has completed substantial provenance and reference-comparison work. However, the investigations in Sections 8.1–8.8 do not by themselves establish a fully independent, label-validated benchmark dataset.
+Stage 6 has completed substantial provenance and reference-comparison work. However, the investigations in Sections 8.1-8.9 do not by themselves establish a fully independent, label-validated benchmark dataset.
 
 ---
 
@@ -878,7 +934,7 @@ Stage 6 has completed substantial provenance and reference-comparison work. Howe
 
 The 37,442-row local HARPS dataset has passed the documented ESO archive observation-matching and numerical consistency checks. All inspected local observations were matched to unique ESO archive records, supporting their archive provenance.
 
-The target-level investigations in Sections 8.1–8.8 provide a more detailed assessment of publication overlap, instrument and pipeline consistency, and reference-data limitations. They also demonstrate why archive provenance must be distinguished from scientific benchmark independence.
+The target-level investigations in Sections 8.1-8.9 provide a more detailed assessment of publication overlap, instrument and pipeline consistency, and reference-data limitations. They also demonstrate why archive provenance must be distinguished from scientific benchmark independence.
 
 HD136352 illustrates this distinction: the local ESO observations have verified archive provenance and show broad agreement with DACE standard HARPS measurements, but seven HARPS15 records have unresolved RV discrepancies. The Kane et al. (2020) comparison is a separate published-table check, while the 240 one-hour-binned Udry et al. (2019) measurements have not been directly validated observation by observation.
 
