@@ -1,0 +1,983 @@
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:32:46.360
+TARGET: HD192310
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5587 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:32:46.360]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-15T06:55:13.399_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:32:46.360_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:04.850]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-15T06:55:13.399_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:04.850</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-15T06:55:13.399]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>18044563</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-15T06:55:13.399</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:32:46.360_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78169E-7 6.91326E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:33:49.820
+TARGET: HD192310
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5587 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:33:49.820]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-15T10:39:47.815_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:33:49.820_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:48.380]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-15T10:39:47.815_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:48.380</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-15T10:39:47.815]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>17592833</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-15T10:39:47.815</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:33:49.820_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78168E-7 6.91325E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:34:34.217
+TARGET: HD96700
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5586 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:34:34.217]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-14T23:23:21.869_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:34:34.217_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:35:59.683]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-14T23:23:21.869_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:59.683</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-14T23:23:21.869]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>19408007</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-14T23:23:21.869</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:34:34.217_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78116E-7 6.9123E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:35:23.940
+TARGET: HD192310
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5587 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:35:23.940]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-15T07:02:56.887_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:35:23.940_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:35:17.207]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-15T07:02:56.887_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:17.207</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-15T07:02:56.887]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>18541651</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-15T07:02:56.887</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:35:23.940_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78169E-7 6.91326E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:35:49.210
+TARGET: HD192310
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5587 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:35:49.210]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-15T10:35:56.301_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:35:49.210_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:34:33.303]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-15T10:35:56.301_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:34:33.303</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-15T10:35:56.301]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>17700769</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-15T10:35:56.301</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:35:49.210_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78168E-7 6.91325E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:36:24.377
+TARGET: HD96700
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5586 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:24.377]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-14T23:15:20.070_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:36:24.377_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:04.843]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-14T23:15:20.070_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:04.843</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-14T23:15:20.070]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>19516837</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-14T23:15:20.070</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:36:24.377_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78116E-7 6.9123E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:36:32.703
+TARGET: HD215152
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5597 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:32.703]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-15T10:03:16.182_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:36:32.703_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:34.230]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-15T10:03:16.182_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:34.230</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-15T10:03:16.182]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>17013149</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-15T10:03:16.182</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:36:32.703_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78183E-7 6.913529999999999E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>
+
+==========================================================================================
+PRODUCT: ADP.2014-09-25T15:36:35.430
+TARGET: HD192310
+HTTP CONTENT TYPE: application/x-votable+xml;content=datalink
+RESPONSE LENGTH: 5587 bytes
+------------------------------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:36:35.430]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5261760</TD>
+            <TD>HARPS.2011-06-15T06:59:05.233_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+            <TD />
+            <TD>ADP.2014-09-25T15:36:35.430_soda</TD>
+            <TD />
+            <TD>#cutout</TD>
+            <TD>Cutout of #this (SODA-sync)</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD />
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2014-09-25T15:35:42.330]]></TD>
+            <TD />
+            <TD />
+            <TD>#auxiliary</TD>
+            <TD>Ancillary file associated to the requested file</TD>
+            <TD>application/x-tar</TD>
+            <TD>6389760</TD>
+            <TD>HARPS.2011-06-15T06:59:05.233_DRS_HARPS_3.5.tar</TD>
+            <TD>ANCILLARY.HARPSTAR</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:42.330</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2011-06-15T06:59:05.233]]></TD>
+            <TD />
+            <TD />
+            <TD>#progenitor</TD>
+            <TD>File used to generate the requested file (processing provenance)</TD>
+            <TD>application/fits</TD>
+            <TD>18223539</TD>
+            <TD />
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2011-06-15T06:59:05.233</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2023-12-04T15:16:53.464]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/fits</TD>
+            <TD>167607360</TD>
+            <TD>HARPS_RVCAT_2023_DR1.fits</TD>
+            <TD>SCIENCE.CATALOG</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-12-04T15:16:53.464</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430</TD>
+            <TD><![CDATA[https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430&eso_download=data_documentation]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#data_documentation</TD>
+            <TD>Release description of the collection the requested file belongs to</TD>
+            <TD>application/pdf</TD>
+            <TD>1000000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+  <RESOURCE ID="ADP.2014-09-25T15:36:35.430_soda" type="meta" utype="adhoc:service">
+    <PARAM arraysize="*" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://dataportal.eso.org/dataPortal/soda/sync" />
+    <PARAM arraysize="*" datatype="char" name="standardID" value="ivo://ivoa.net/std/SODA#sync-1.0" />
+    <GROUP name="inputParams">
+      <PARAM arraysize="*" datatype="char" name="ID" ucd="meta.id;meta.dataset" value="ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430">
+        <DESCRIPTION>The publisher DID of the dataset of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM arraysize="2" datatype="double" name="BAND" ucd="em.wl;stat.interval" unit="m" value="" xtype="interval">
+        <DESCRIPTION>The wavelength intervals to be extracted</DESCRIPTION>
+        <VALUES>
+          <MAX value="3.78169E-7 6.91326E-7" />
+        </VALUES>
+      </PARAM>
+    </GROUP>
+  </RESOURCE>
+</VOTABLE>

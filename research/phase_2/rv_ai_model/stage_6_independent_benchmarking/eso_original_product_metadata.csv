@@ -1,0 +1,9 @@
+dp_id,target_name,instrument_name,dataproduct_type,obs_collection,proposal_id,access_url,access_format,access_estsize,obs_release_date
+ADP.2014-09-25T15:32:46.360,HD192310,HARPS,spectrum,HARPS,087.C-0990(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:32:46.360,application/x-votable+xml;content=datalink,5261,2013-04-01T00:00:00Z
+ADP.2014-09-25T15:33:49.820,HD192310,HARPS,spectrum,HARPS,087.C-0990(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:33:49.820,application/x-votable+xml;content=datalink,5261,2013-04-01T00:00:00Z
+ADP.2014-09-25T15:34:34.217,HD96700,HARPS,spectrum,HARPS,183.C-0972(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:34:34.217,application/x-votable+xml;content=datalink,5261,2014-04-01T00:00:00Z
+ADP.2014-09-25T15:35:23.940,HD192310,HARPS,spectrum,HARPS,087.C-0990(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:23.940,application/x-votable+xml;content=datalink,5261,2013-04-01T00:00:00Z
+ADP.2014-09-25T15:35:49.210,HD192310,HARPS,spectrum,HARPS,087.C-0990(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:35:49.210,application/x-votable+xml;content=datalink,5261,2013-04-01T00:00:00Z
+ADP.2014-09-25T15:36:24.377,HD96700,HARPS,spectrum,HARPS,183.C-0972(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:24.377,application/x-votable+xml;content=datalink,5261,2014-04-01T00:00:00Z
+ADP.2014-09-25T15:36:32.703,HD215152,HARPS,spectrum,HARPS,183.C-0972(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:32.703,application/x-votable+xml;content=datalink,5261,2014-04-01T00:00:00Z
+ADP.2014-09-25T15:36:35.430,HD192310,HARPS,spectrum,HARPS,087.C-0990(A),https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2014-09-25T15:36:35.430,application/x-votable+xml;content=datalink,5261,2013-04-01T00:00:00Z
