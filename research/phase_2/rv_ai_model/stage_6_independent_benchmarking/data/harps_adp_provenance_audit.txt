@@ -1,0 +1,50 @@
+HARPS ADP PROVENANCE AUDIT
+=============================================
+Total records: 35
+Records with ADP DPID: 35
+Missing ADP DPID: 0
+Missing target: 0
+Unique ADP DPIDs: 35
+Duplicate ADP DPIDs: 0
+
+TARGET COUNTS:
+  HD104006: 5
+  HD109200: 5
+  HD144628: 6
+  HD154577: 7
+  HD165920: 7
+  HD85512: 5
+
+DRS VERSIONS:
+  3.5: 21
+  3.8: 14
+
+TARGET / MASK COMBINATIONS:
+  HD104006 / K5: 5
+  HD109200 / K5: 5
+  HD144628 / K5: 6
+  HD154577 / K5: 7
+  HD165920 / K5: 7
+  HD85512 / K5: 5
+
+PROGRAMS:
+  60.A-9036(A): 35
+
+INSTRUMENT MODES:
+  HAM: 35
+
+TECHNIQUES:
+  ECHELLE: 35
+
+DPR TYPES:
+  STAR,WAVE,K0: 12
+  STAR,WAVE,K1: 12
+  STAR,WAVE,K3: 6
+  STAR,WAVE,K5: 5
+
+DUPLICATE ADP IDENTIFIERS:
+  None
+
+NOTE:
+This audit checks TAP catalogue metadata and ADP identifier consistency.
+It does not yet download or validate the underlying FITS products.

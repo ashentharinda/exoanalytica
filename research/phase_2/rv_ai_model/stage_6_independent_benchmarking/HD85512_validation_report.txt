@@ -1,0 +1,93 @@
+
+EXOANALYTICA
+STAGE 6 - INDEPENDENT BENCHMARKING
+HD85512 RAW OBSERVATION VALIDATION REPORT
+==================================================
+
+1. OBSERVATION IDENTIFICATION
+Target: HD85512
+Instrument: HARPS
+Observation: 2015-05-28T01:04:52.526
+Exposure: 599.9936 seconds
+DRS version: 3.5
+Mask: K5
+Mode: HAM
+
+2. DATA PROVENANCE
+ESO DataLink association: CONFIRMED
+Raw product ID: HARPS.2015-05-28T01:04:52.526
+Associated ADP ID: ADP.2015-05-28T23:55:43.023
+Ancillary TAR association: CONFIRMED
+
+3. RAW FITS VALIDATION
+Downloaded compressed file size: 16,921,733 bytes
+Expected ESO size: 16,921,733 bytes
+Download size check: PASS
+Unix .Z decompression: PASS
+Decompressed size: 35,262,720 bytes
+FITS structure: PASS
+HDU count: 3
+Object identification: HD85512
+Observation date: MATCH
+
+4. CCD DATA AUDIT
+CCD image dimensions: 4096 x 2148 each
+CCD 1 saturated pixels: 2,180 (0.024778%)
+CCD 2 saturated pixels: 1,771 (0.020129%)
+Zero pixels: 0 in both images
+
+Note: Saturation locations relative to spectral traces were
+not investigated. Saturation impact is therefore undetermined.
+
+5. CCF / BIS CONSISTENCY
+CCF RV: -8.22435893479197 km/s
+BIS RV: -8.22435894578214 km/s
+BIS span: 0.034024668744042 km/s
+BERV: -17.61552984201 km/s
+Drift RV used: 0.0 km/s
+CCF dimensions: 73 x 161
+CCF/BIS object identification: MATCH
+
+Interpretation:
+CCF and BIS metadata are internally consistent with the
+catalogue observation. They are products of the same DRS
+processing chain and do not constitute independent RV validation.
+
+6. KNOWN LIMITATIONS
+- The May 28/30 RV anomaly has not been scientifically explained.
+- A common-mode shift was observed in multiple targets.
+- Instrumental, calibration, stellar, and processing causes
+  have not been conclusively distinguished.
+- Ancillary FITS products reported DATASUM=0 and checksum
+  verification failure; this is not proof of data corruption.
+- Several ancillary headers contain ORIGIN=TEST; its precise
+  meaning for these products remains unresolved.
+- The S1D error column was reported as NaN.
+- This is a sample-level validation, not validation of the
+  complete RV dataset.
+- No independent RV extraction from raw CCD pixels was performed.
+
+7. FINAL ASSESSMENT
+ESO provenance: PASS
+Raw download size: PASS
+Raw decompression: PASS
+Raw FITS structure: PASS
+Observation metadata: PASS
+CCF/BIS metadata consistency: PASS
+Scientific cause of RV anomaly: UNRESOLVED
+Full dataset readiness: NOT YET ESTABLISHED
+
+CONCLUSION
+The HD85512 observation has a verified ESO provenance chain
+and a successfully decoded, structurally valid raw FITS file.
+The associated CCF/BIS products are metadata-consistent with
+the catalogue RV.
+
+This evidence supports sample-level data provenance and
+structural validation. It does not establish the cause of
+the observed RV anomaly or independently validate the RV
+measurement.
+
+==================================================
+Report generated: 2026-12-13
+==================================================
