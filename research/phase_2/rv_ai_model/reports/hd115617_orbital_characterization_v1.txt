@@ -1,0 +1,62 @@
+EXOANALYTICA - ORBITAL CHARACTERIZATION V1
+=================================================================
+
+Target: HD115617 / 61 Virginis
+Input model: PLUS_BOTH
+Stellar mass: 0.915 +/- 0.053 Solar masses
+
+METHOD
+- RV mass function solved numerically using bisection.
+- sin(i) = 1 assumed to calculate minimum mass Mp sin(i).
+- Semi-major axis calculated using Kepler's Third Law.
+- Inclination is unknown.
+- Stellar mass uncertainty is recorded but not propagated.
+- Formal fitted parameter uncertainties are unavailable.
+- Candidate periods were fixed using the same dataset.
+
+RESULTS
+
+Candidate: P_123.666d
+Reference: 61 Vir d
+Period: 123.666123 days
+RV semi-amplitude K: 1.024984 m/s
+Eccentricity: 0.000000
+Minimum mass Mp sin(i): 7.526787 Earth masses
+Semi-major axis: 0.47161021 AU
+NASA reference minimum mass: 22.9
+
+Candidate: P_184.576d
+Reference: No matching reference
+Period: 184.576303 days
+RV semi-amplitude K: 0.965300 m/s
+Eccentricity: 0.000000
+Minimum mass Mp sin(i): 8.100847 Earth masses
+Semi-major axis: 0.61593318 AU
+NASA reference minimum mass: None
+
+Candidate: P_38.051d
+Reference: 61 Vir c
+Period: 38.051115 days
+RV semi-amplitude K: 3.853263 m/s
+Eccentricity: 0.107043
+Minimum mass Mp sin(i): 18.993359 Earth masses
+Semi-major axis: 0.21494783 AU
+NASA reference minimum mass: 18.2
+
+Candidate: P_4.214d
+Reference: 61 Vir b
+Period: 4.214214 days
+RV semi-amplitude K: 2.380058 m/s
+Eccentricity: 0.142616
+Minimum mass Mp sin(i): 5.608389 Earth masses
+Semi-major axis: 0.04957083 AU
+NASA reference minimum mass: 5.1
+
+SCIENTIFIC LIMITATIONS
+- Results are conditional on the fitted fixed-period model.
+- These calculations do not confirm planet candidates.
+- No formal uncertainty propagation was performed.
+- True planetary mass cannot be determined without inclination.
+- Stellar mass is a literature input, not measured by this module.
+
+Raw observations and existing Stage 5 scripts were not modified.

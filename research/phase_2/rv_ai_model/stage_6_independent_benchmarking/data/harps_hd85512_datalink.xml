@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <TABLE>
+      <INFO name="QUERY_STATUS" value="OK" />
+      <FIELD name="ID" datatype="char" ucd="meta.id;meta.main" arraysize="*" />
+      <FIELD name="access_url" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <FIELD name="service_def" datatype="char" ucd="meta.ref" arraysize="*" />
+      <FIELD name="error_message" datatype="char" ucd="meta.code.error" arraysize="*" />
+      <FIELD name="semantics" datatype="char" ucd="meta.code" arraysize="*" />
+      <FIELD name="description" datatype="char" ucd="meta.note" arraysize="*" />
+      <FIELD name="content_type" datatype="char" ucd="meta.code.mime" arraysize="*" />
+      <FIELD name="content_length" datatype="long" ucd="phys.size;meta.file" unit="byte" />
+      <FIELD name="eso_origfile" datatype="char" ucd="meta.id;meta.file" arraysize="*" />
+      <FIELD name="eso_category" datatype="char" ucd="meta.code.class;meta.dataset" arraysize="*" />
+      <FIELD name="eso_datalink" datatype="char" ucd="meta.ref.url" arraysize="*" />
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>ivo://eso.org/ID?HARPS.2015-05-28T01:04:52.526</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/HARPS.2015-05-28T01:04:52.526]]></TD>
+            <TD />
+            <TD />
+            <TD>#this</TD>
+            <TD>Requested file</TD>
+            <TD>application/fits</TD>
+            <TD>16921733</TD>
+            <TD>HARPS.2015-05-28T01:04:52.526.fits.Z</TD>
+            <TD />
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?HARPS.2015-05-28T01:04:52.526</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?HARPS.2015-05-28T01:04:52.526</TD>
+            <TD><![CDATA[https://dataportal.eso.org/dataPortal/file/ADP.2015-05-28T23:55:43.023]]></TD>
+            <TD />
+            <TD />
+            <TD>#derivation</TD>
+            <TD>Science product derived from the requested file</TD>
+            <TD>application/x-fits-bintable</TD>
+            <TD>5264640</TD>
+            <TD>HARPS.2015-05-28T01:04:52.526_s1d_A_DRS_HARPS_3.5_ESOSDP.fits</TD>
+            <TD>SCIENCE.SPECTRUM</TD>
+            <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2015-05-28T23:55:43.023</TD>
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?HARPS.2015-05-28T01:04:52.526</TD>
+            <TD><![CDATA[https://archive.eso.org/calselector/v1/associations?dp_id=HARPS.2015-05-28T01:04:52.526&mode=Raw2Raw&responseformat=votable]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw</TD>
+            <TD>List of access points of all the raw calibrations associated to the provided input raw file, and siblings (if any)</TD>
+            <TD>application/x-votable+xml</TD>
+            <TD>500000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+          <TR>
+            <TD>ivo://eso.org/ID?HARPS.2015-05-28T01:04:52.526</TD>
+            <TD><![CDATA[https://archive.eso.org/calselector/v1/associations?dp_id=HARPS.2015-05-28T01:04:52.526&mode=Raw2Master&responseformat=votable]]></TD>
+            <TD />
+            <TD />
+            <TD>http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master</TD>
+            <TD>List of access points of all the master calibrations associated to the provided input raw file, and siblings (if any)</TD>
+            <TD>application/x-votable+xml</TD>
+            <TD>500000</TD>
+            <TD />
+            <TD />
+            <TD />
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+</VOTABLE>
