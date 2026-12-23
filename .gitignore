@@ -12,3 +12,5 @@ env/
 
 # Local audit and research backups
 *.bak
+
+/phase2_6_harps_reference_scan.txt
